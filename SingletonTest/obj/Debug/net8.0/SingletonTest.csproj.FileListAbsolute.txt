@@ -1,0 +1,14 @@
+E:\Tutorials\SingletonTest\SingletonTest\bin\Debug\net8.0\SingletonTest.exe
+E:\Tutorials\SingletonTest\SingletonTest\bin\Debug\net8.0\SingletonTest.deps.json
+E:\Tutorials\SingletonTest\SingletonTest\bin\Debug\net8.0\SingletonTest.runtimeconfig.json
+E:\Tutorials\SingletonTest\SingletonTest\bin\Debug\net8.0\SingletonTest.dll
+E:\Tutorials\SingletonTest\SingletonTest\bin\Debug\net8.0\SingletonTest.pdb
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.AssemblyInfoInputs.cache
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.AssemblyInfo.cs
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.csproj.CoreCompileInputs.cache
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.dll
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\refint\SingletonTest.dll
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.pdb
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\SingletonTest.genruntimeconfig.cache
+E:\Tutorials\SingletonTest\SingletonTest\obj\Debug\net8.0\ref\SingletonTest.dll
